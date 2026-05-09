@@ -1,0 +1,9 @@
+RunResult:
+- Last agent: Agent(name="Translator", ...)
+- Final output (str):
+    میں انس لودھی ہوں، میں سافٹ ویئر انجینئرنگ کا طالب علم ہوں اور آج کل جیمنی (Gemini) کو استعمال کرتے ہوئے ایک اے آئی (AI) ٹرانسلیٹر ایجنٹ بنا رہا ہوں۔
+- 1 new item(s)
+- 1 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)

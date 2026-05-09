@@ -1,0 +1,14 @@
+﻿
+=============================================
+AI ASSIGNMENT PRACTICE BY: ANAS LODHI
+=============================================
+
+RunResult:
+- Last agent: Agent(name="Translator", ...)
+- Final output (str):
+    ┘à█î╪▒╪º ┘å╪º┘à ╪º┘å╪│ ┘ä┘ê╪»┌╛█î █ü█Æ█ö
+- 1 new item(s)
+- 1 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
